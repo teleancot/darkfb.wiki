@@ -15,5 +15,7 @@ $ pip install futures
 $ pip install rich
 
 $ git clone https://github.com/teleancot/darkfb
+
 $ cd darkfb
+
 $ python run.py
